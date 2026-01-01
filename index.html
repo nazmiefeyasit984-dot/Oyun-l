@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MiniCraft Bacroks - Nazmi Efe Studios</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
+        
+        :root {
+            --mc-green: #52a535;
+            --mc-gold: #ffcc00;
+            --mc-dark: #1e1e1e;
+        }
+
+        body {
+            margin: 0; padding: 0; font-family: 'VT323', monospace;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://wallpaperaccess.com/full/116345.jpg');
+            background-size: cover; background-attachment: fixed; color: white;
+            display: flex; flex-direction: column; align-items: center;
+        }
+
+        header { text-align: center; padding: 50px 20px; }
+        .game-title { font-size: 80px; margin: 10px 0; text-shadow: 5px 5px #000; color: #fff; }
+
+        .container {
+            width: 90%; max-width: 1000px;
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px; margin-bottom: 50px;
+        }
+
+        /* VERSİYON KARTLARI */
+        .version-card {
+            background: rgba(30, 30, 30, 0.95); border: 4px solid #444;
+            padding: 30px; text-align: center; transition: 0.3s;
+        }
+        .version-card.pro { border-color: var(--mc-gold); box-shadow: 0 0 20px rgba(255, 204, 0, 0.3); }
+        
+        .tag { padding: 5px 15px; display: inline-block; margin-bottom: 15px; font-size: 20px; }
+        .tag.stable { background: var(--mc-green); }
+        .tag.pro-tag { background: var(--mc-gold); color: #000; font-weight: bold; }
+
+        .btn-download {
+            display: block; width: 100%; padding: 15px; margin-top: 20px;
+            background: #4a4a4a; border: 4px solid #000; color: white;
+            font-size: 28px; text-decoration: none; box-shadow: inset 4px 4px #777;
+        }
+        .btn-download:hover { background: var(--mc-green); box-shadow: inset 4px 4px #8ed476; }
+
+        /* KARŞILAŞTIRMA TABLOSU */
+        .comparison-section { width: 90%; max-width: 800px; margin: 40px 0; }
+        .stats-table {
+            width: 100%; border-collapse: collapse; background: rgba(0,0,0,0.7);
+            font-size: 22px; border: 2px solid #555;
+        }
+        .stats-table th, .stats-table td {
+            padding: 15px; border: 1px solid #444; text-align: center;
+        }
+        .stats-table th { background: #111; color: var(--mc-green); }
+
+        /* YAPIM EVİ & YAPIMCI (FOOTER) */
+        footer {
+            width: 100%; background: rgba(0,0,0,0.9); border-top: 4px solid var(--mc-green);
+            padding: 50px 0; margin-top: 50px;
+        }
+        .footer-content {
+            max-width: 1000px; margin: 0 auto;
+            display: flex; flex-wrap: wrap; justify-content: center; gap: 60px;
+            text-align: center;
+        }
+        .footer-box h3 { color: var(--mc-green); margin: 0; font-size: 24px; }
+        .footer-box p { font-size: 35px; margin: 10px 0; }
+        .class-tag {
+            background: var(--mc-gold); color: #000; padding: 2px 15px;
+            font-weight: bold; font-size: 22px; border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <div style="letter-spacing: 5px; color: #ccc;">OFFICIAL DOWNLOAD PAGE</div>
+        <h1 class="game-title">MiniCraft Bacroks</h1>
+        <p style="font-size: 24px; color: var(--mc-gold);">Nazmi Efe Studios Gururla Sunar</p>
+    </header>
+
+    <div class="container">
+        <div class="version-card">
+            <div class="tag stable">KARARLI SÜRÜM</div>
+            <h2>v1.22.123</h2>
+            <p style="color: #aaa;">Dosya: bb3cb6f78b081d4d8c6f.apk</p>
+            <div style="text-align: left; margin: 20px 0; min-height: 100px;">
+                • Klasik Blok Deneyimi<br>
+                • Tüm Telefonlarla Uyumlu<br>
+                • Düşük Pil Tüketimi
+            </div>
+            <a href="bb3cb6f78b081d4d8c6f.apk" class="btn-download" download>APK İNDİR</a>
+        </div>
+
+        <div class="version-card pro">
+            <div class="tag pro-tag">YENİ & PRO</div>
+            <h2>v1.22.314</h2>
+            <p style="color: #aaa;">Dosya: 18c1c27400c3858e64e9.apk</p>
+            <div style="text-align: left; margin: 20px 0; min-height: 100px;">
+                • 100 KM Dev Harita Desteği<br>
+                • Gelişmiş Gölgelendirme<br>
+                • Sınırsız Blok Koyma Mesafesi
+            </div>
+            <a href="18c1c27400c3858e64e9.apk" class="btn-download" style="background: var(--mc-gold); color: black;" download>PRO İNDİR</a>
+        </div>
+    </div>
+
+    <div class="comparison-section">
+        <h2 style="text-align: center; color: var(--mc-green);">SÜRÜM KARŞILAŞTIRMASI</h2>
+        <table class="stats-table">
+            <thead>
+                <tr>
+                    <th>Özellik</th>
+                    <th>v1.22.123</th>
+                    <th>v1.22.314 (PRO)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Dünya Boyutu</td>
+                    <td>Standart</td>
+                    <td>100 KM+</td>
+                </tr>
+                <tr>
+                    <td>Grafik Modu</td>
+                    <td>kötü</td>
+                    <td>birazcık iyi</td>
+                </tr>
+                <tr>
+                    <td>Dosya Boyutu</td>
+                    <td>2 MB</td>
+                    <td>2,3 MB</td>
+                </tr>
+                <tr>
+                    <td>Hız</td>
+                    <td>Yüksek</td>
+                    <td>Ultra Optimize</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-box">
+                <h3>YAPIM EVİ</h3>
+                <p>NAZMİ EFE STUDIOS</p>
+            </div>
+            <div class="footer-box">
+                <h3>YAPIMCI</h3>
+                <p>NAZMİ EFE YASIT</p>
+                <span class="class-tag">SINIF: 4/B</span>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 40px; color: #555;">
+            © 2026 MiniCraft Bacroks Project. Tüm hakları Nazmi Efe Yasıt'a aittir.
+        </div>
+    </footer>
+
+</body>
+</html>
+        
